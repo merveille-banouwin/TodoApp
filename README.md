@@ -5,7 +5,7 @@ BANOUWIN merveille et DISSANDONGUI hilary
 Application Android de gestion de tâches (liste de choses à faire), écrite en **Kotlin** avec les **Views / layouts XML** et le **View Binding**.
 
 Projet réalisé par **BANOUWIN merveille** et **DISSANDONGUI hilary** (Licence 3 Réseaux et Télécommunications, HECM Calavi).
-Vidéo d'explication du code : 
+Vidéo d'explication du code : https://drive.google.com/file/d/1zTTrbpC4CHOJMRk--KrxLEof_zs2oGff/view?usp=sharing
 
 ## Fonctionnalités
 
